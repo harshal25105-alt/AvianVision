@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.env
+
+# Dataset
+dataset/
+dataset backup/
+
+# Backups
+backups/
+*backup*.py
+* backup*.py
+
+# Temporary files
+.agents/
+*.log
+.DS_Store
+
+# Outputs: keep only the final trained model
+outputs/*
+!outputs/optimizer_experiment/
+outputs/optimizer_experiment/*
+!outputs/optimizer_experiment/best_model.pth
